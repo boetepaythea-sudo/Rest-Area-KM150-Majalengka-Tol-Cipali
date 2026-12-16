@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10264a">
+  <title>REST AREA KM150 TOL CIPALI ( MAJALENGKA )</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="logo">KM150</span><span><b>REST AREA KM150 TOL CIPALI</b><small>( MAJALENGKA )</small></span></a>
+  <nav><button id="myBookings" class="btn ghost" hidden>Booking Saya</button><button id="loginOpen" class="btn outline">Login</button><button id="registerOpen" class="btn gold">Daftar</button><button id="logout" class="btn outline" hidden>Keluar</button></nav>
+</header>
+<main id="catalogPage">
+  <section class="hero"><div class="hero-inner"><span class="kicker">PELUANG USAHA DI JALUR TOL CIPALI</span><h1>Temukan Lokasi Terbaik<br>untuk Bisnis Anda</h1><p>Pilih ruang usaha, area kuliner, retail, dan unit komersial di REST AREA KM150 TOL CIPALI ( MAJALENGKA ).</p><a class="btn gold big" href="#units">Jelajahi Unit</a></div></section>
+  <section class="section wrap" id="units"><span class="kicker dark">KATALOG PROPERTI</span><h2>Unit & Area Disewakan</h2><p class="muted">Lihat pilihan unit dan ajukan permintaan sewa secara online.</p><div id="unitGrid" class="grid"><p class="muted">Memuat unit...</p></div></section>
+  <section class="features wrap"><article><i>📍</i><h3>Lokasi Strategis</h3><p>Berada di koridor Tol Cipali, wilayah Majalengka.</p></article><article><i>🏬</i><h3>Beragam Unit</h3><p>Pilihan area komersial untuk berbagai jenis usaha.</p></article><article><i>🤝</i><h3>Dukungan Marketing</h3><p>Permintaan Anda akan diteruskan ke tim pengelola.</p></article></section>
+</main>
+<main id="customerPage" class="wrap page" hidden><div class="pagehead"><div><span class="kicker dark">AREA CUSTOMER</span><h1>Booking Saya</h1><p id="customerEmail" class="muted"></p></div><button id="backCatalog" class="btn outline">Kembali ke Katalog</button></div><section class="panel"><h2>Riwayat Permintaan Sewa</h2><div id="customerBookingList" class="stack">Memuat...</div></section></main>
+<footer>© <span id="year"></span> REST AREA KM150 TOL CIPALI ( MAJALENGKA )</footer>
+
+<dialog id="authDialog">
+  <button class="x" data-close="authDialog">×</button><div class="dialogbody"><span class="kicker dark">AKUN CUSTOMER</span><h2 id="authHeading">Login Customer</h2>
+  <form id="authForm" class="form">
+    <label id="nameWrap" hidden>Nama lengkap<input id="authName" autocomplete="name"></label>
+    <label>Email<input id="authEmail" type="email" autocomplete="email" required></label>
+    <label>Password<input id="authPassword" type="password" minlength="8" autocomplete="current-password" required></label>
+    <button id="authSubmit" class="btn primary full">Login</button><p id="authMessage" class="message"></p>
+  </form><button id="authSwitch" class="link">Belum punya akun? Daftar customer</button><p class="fine">Pendaftaran publik hanya untuk customer. Akun admin dibuat oleh pengelola melalui Firebase Authentication.</p></div>
+</dialog>
+<dialog id="bookingDialog">
+  <button class="x" data-close="bookingDialog">×</button><div class="dialogbody"><span class="kicker dark">FORMULIR PEMESANAN</span><h2>Ajukan Booking Unit</h2><p id="bookingUnitInfo" class="muted"></p>
+  <form id="bookingForm" class="form"><label>Tanggal mulai sewa<input id="startDate" type="date" required></label><label>Durasi sewa (bulan)<input id="duration" type="number" min="1" max="120" value="12" required></label><label>Catatan / rencana usaha<textarea id="bookingNotes" rows="3" maxlength="1000"></textarea></label><button class="btn primary full">Kirim Permintaan Booking</button><p id="bookingMessage" class="message"></p></form><p class="fine">Pengajuan ini bukan kontrak atau bukti pembayaran. Tim admin akan menghubungi Anda untuk verifikasi dan tindak lanjut.</p></div>
+</dialog>
+<script type="module" src="script.js"></script>
+</body></html>
